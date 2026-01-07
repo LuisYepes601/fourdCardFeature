@@ -68,7 +68,12 @@ body {
     min-height: 300px;
     justify-content: space-between;
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    gap: 1rem;
+}
 
+.main-grid>div:nth-child(even) {
+
+    background-color: #FBE580;
 }
 
 .info-principal {
@@ -108,10 +113,16 @@ body {
     justify-content: flex-end;
 }
 
+.card-img>img {
+    width: 100%;
+    max-width: 100px;
+}
+
 @media(max-width:780px) {
-    .main-grid{
+    .main-grid {
         gap: 2rem;
     }
+
     .main-grid>div {
         grid-column: 1/4;
 
